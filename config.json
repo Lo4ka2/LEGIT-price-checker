@@ -1,0 +1,19 @@
+{
+  "max_price": 5000,
+  "check_interval": 60,
+  "price_deviation": 70,
+  "use_proxy": false,
+  "proxy_url": "",
+  "platforms": {
+    "funpay": true,
+    "playerok": true,
+    "lolz": false,
+    "avito": false
+  },
+  "telegram": {
+    "enabled": false,
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "targets": {}
+}
